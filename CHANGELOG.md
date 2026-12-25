@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/lasme-ephrem/lasmium-pulse/compare/v1.3.0...v1.4.0) (2026-12-25)
+
+
+### Features
+
+* **ui,player:** distinct Focus vs Theater layouts, collapsible chat rail, pro search, image presets & fine sync ([be7a412](https://github.com/lasme-ephrem/lasmium-pulse/commit/be7a412545ca8004cf2483ba5ffbe4514380ff46))
+
 ## [1.3.0](https://github.com/lasme-ephrem/lasmium-pulse/compare/v1.2.1...v1.3.0) (2026-12-25)
 
 
