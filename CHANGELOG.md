@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.0](https://github.com/lasme-ephrem/lasmium-pulse/compare/v1.2.1...v1.3.0) (2026-12-25)
+
+
+### Features
+
+* **ui,player:** smart 16:9 multi-view, AV1/HEVC codecs, image enhancer & studio audio mixer ([bc8290e](https://github.com/lasme-ephrem/lasmium-pulse/commit/bc8290ea234d1488befe50ebd442af5d2442e329))
+
+
+### Bug Fixes
+
+* **header:** restore compact language selector in top bar ([ef4261e](https://github.com/lasme-ephrem/lasmium-pulse/commit/ef4261e21bc60a35d6e9184b59004eae02ef5746))
+
 ## [1.2.1](https://github.com/lasme-ephrem/lasmium-pulse/compare/v1.2.0...v1.2.1) (2026-10-28)
 
 
