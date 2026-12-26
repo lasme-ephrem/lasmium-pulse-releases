@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/lasme-ephrem/lasmium-pulse/compare/v1.5.0...v1.5.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **desktop:** disable titlebar drag while menus/modals open, center stream pill, enlarge bar & remove icon ([a68eda5](https://github.com/lasme-ephrem/lasmium-pulse/commit/a68eda565e0e68700789a59bc0fecc5721d0d8d7))
+
 ## [1.5.0](https://github.com/lasme-ephrem/lasmium-pulse/compare/v1.4.0...v1.5.0) (2026-12-26)
 
 
