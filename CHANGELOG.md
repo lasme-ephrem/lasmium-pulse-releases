@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/lasme-ephrem/lasmium-pulse/compare/v1.4.0...v1.5.0) (2026-12-26)
+
+
+### Features
+
+* **ui:** redesign settings, command palette, studio popover & top bar; remove presets and 04 branding ([d2ac2d8](https://github.com/lasme-ephrem/lasmium-pulse/commit/d2ac2d8324a40c2e89607e49e61e675728713eee))
+
 ## [1.4.0](https://github.com/lasme-ephrem/lasmium-pulse/compare/v1.3.0...v1.4.0) (2026-12-25)
 
 

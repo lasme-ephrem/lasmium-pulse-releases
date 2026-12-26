@@ -2,7 +2,7 @@
 
 <img src="./public/favicon.svg" alt="Lasmium Pulse Logo" width="84" height="84" />
 
-# LASMIUM *Pulse* `04`
+# LASMIUM *Pulse*
 
 **Visualiseur Twitch moderne • Multi-vue jusqu'à 9 écrans • Bloqueur de publicités HLS • Chat hybride • Compte Twitch**
 

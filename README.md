@@ -2,7 +2,7 @@
 
 <img src="./public/favicon.svg" alt="Lasmium Pulse logo" width="84" height="84" />
 
-# LASMIUM *Pulse* `04`
+# LASMIUM *Pulse*
 
 **Modern Twitch viewer • Multi-view up to 9 screens • Ad-free HLS proxy • Hybrid chat • Twitch account**
 
