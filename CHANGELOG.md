@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.2](https://github.com/lasme-ephrem/lasmium-pulse/compare/v1.5.1...v1.5.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* **desktop,ui:** seamless full-width titlebar hairline, true viewport centering & live update progress bar ([c6bcaba](https://github.com/lasme-ephrem/lasmium-pulse/commit/c6bcaba6f0849cc7eca0e6cb38e3f6e492eb65a7))
+
 ## [1.5.1](https://github.com/lasme-ephrem/lasmium-pulse/compare/v1.5.0...v1.5.1) (2026-12-26)
 
 
